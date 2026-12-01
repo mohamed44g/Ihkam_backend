@@ -93,6 +93,6 @@ async function bootstrap() {
   });
   if (isDevelopmentEnvironment()) configureSwagger(app);
   app.enableShutdownHooks();
-  await app.listen(process.env.PORT ?? 5100);
+  await app.listen(process.env.PORT ?? 5100, process.env.HOST ?? '127.0.0.1');
 }
 await bootstrap();
